@@ -1,0 +1,158 @@
+[comment]: <> (SPDX-License-Identifier: AGPL-3.0)
+
+[comment]: <> (----------------------------------------------------)
+[comment]: <> (Copyright © 2024, 2025, 2026)
+[comment]: <> (            Pellegrino Prevete)
+[comment]: <> (All rights reserved)
+[comment]: <> (----------------------------------------------------)
+
+[comment]: <> (This program is free software: you can redistribute)
+[comment]: <> (it and/or modify it under the terms of the)
+[comment]: <> (GNU Affero General Public License as published)
+[comment]: <> (by the Free Software Foundation, either version)
+[comment]: <> (3 of the License.)
+
+[comment]: <> (This program is distributed in the hope that it)
+[comment]: <> (will be useful, but WITHOUT ANY WARRANTY;)
+[comment]: <> (without even the implied warranty of)
+[comment]: <> (MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.)
+[comment]: <> (See the GNU Affero General Public License)
+[comment]: <> (for more details.)
+
+[comment]: <> (You should have received a copy of the)
+[comment]: <> (GNU Affero General Public License)
+[comment]: <> (with this program.)
+[comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
+
+
+The Martian Company is the group behind the
+[Human Instrumentality Project](
+  http://www.humaninstrumentalityproject.org).
+
+<div
+   align="center"
+   width="500" >
+  <div
+     align="top">
+    <a
+       href="https://github.com/themartiancompany">
+      <img
+         src="https://raw.githubusercontent.com/themartiancompany/dogeos-coding-style/cfbc2b6a31a80e651d66340de2237597f3b148fe/media/hip01.jpg"
+         height="250"
+      />
+    <a
+       href="https://dogeos.humaninstrumentalityproject.org">
+      <img
+         src="https://dogeos.data.humaninstrumentalityproject.org/dogeos-landscape.png"
+         height="250"
+      />
+    </a>
+  </div>
+  <div
+     align="center"
+     height="357">
+    <a
+       href="https://ur.humaninstrumentalityproject.org">
+      <img
+         src="https://ur.data.humaninstrumentalityproject.org/ur.png"
+         height="357"
+      />
+    </a>
+    <a
+       href="https://evmfs.humaninstrumentalityproject.org">
+      <img
+         src="https://evmfs.data.humaninstrumentalityproject.org/evmfs.png"
+         height="357"
+      />
+    </a>
+  </div>
+  <div
+     align="bottom"
+     height="400">
+    <a
+       href="https://github.com/themartiancompany/gur">
+      <img
+         src="https://gur.data.humaninstrumentalityproject.org/gurbuild.png"
+         height="400"
+      />
+    </a>
+    <a
+       href="https://libevm.humaninstrumentalityproject.org">
+      <img
+         src="https://libevm.data.humaninstrumentalityproject.org/libevm.png"
+         height="400"
+      />
+    </a>
+  </div>
+</div>
+
+# Human Instrumentality Project (`hip`)
+
+The Human Instrumentality Project provides
+hardware and software for the betterment of
+humanity.
+
+## Hardware
+
+### HIP-01
+
+The HIP-01 is an experimental mobile device
+sold by The Martian Company for the HIP.
+
+[Read the press conference on X](
+  https://x.com/truocolo/status/1800569607821959387)
+
+[Buy one](
+  https://www.paypal.com/ncp/payment/49L4HCVHW26V2)
+(all out for now!)
+
+## Software
+
+### Life
+
+A uncensorable, undeletable, collection of software for
+which there is still no formal definition in literature.
+
+Some define it an app layer.
+
+Runs on mobile devices, on desktop and portable computers.
+
+### [DogeOS](https://dogeos.humaninstrumentalityproject.org)
+
+Extension (so actually a subset) of Life with a specific focus
+on attempting to tackle certain concrete real world plaguing issues.
+
+### [Ur](https://ur.humaninstrumentalityproject.org)
+
+Uncensorable, undeletable, decentralized, distributed,
+unstoppable user repository and application store software
+running on blockchain networks, integral part of Life and DogeOS.
+
+### [Ethereum Virtual Machine File System](https://evmfs.humaninstrumentalityproject.org)
+
+Distributed uncensorable file system used by the Ur running on
+Ethereum Virtual Machine-compatible blockchain networks.
+
+### [Twitter](https://github.com/themartiancompany/twitter)
+
+Uncensorable, undeletable, unstoppable, distributed,
+publishing platform pre-installed on DogeOS and
+distributed through the Ur.
+
+Yes we know this may be weird to read but what do you want to do about it?
+
+If you have doubts install the application with
+
+```bash
+ur \
+  twitter
+```
+
+or go ask Elon Musk,
+but it's not he will tell you all the truth anyway.
+
+And by the way he can always lie, he's an human after all and
+he has no obligations to tell the truth to anybody.
+
+Also eventually it's not like he can do anything about it except
+bringing down this HTTPS page (but not the EVMFS one) or kill us.
