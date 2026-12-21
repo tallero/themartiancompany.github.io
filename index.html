@@ -324,10 +324,15 @@
     .horizontal-container {
       display: flex;
       flex-direction: row;
+      align-items: stretch;
       width: 100%;
       max-width: 80%;
       margin: 0 auto;
       gap: 0rem;
+    }
+
+    .horizontal-container > * {
+      flex: 1;
     }
   </style>
 </head>
@@ -337,31 +342,34 @@ href="http://www.humaninstrumentalityproject.org">Human Instrumentality
 Project</a>.</p>
 <div>
 <div class="horizontal-container" data-align="top">
-<a
-     href="https://github.com/themartiancompany"> <img
-       src="https://raw.githubusercontent.com/themartiancompany/dogeos-coding-style/cfbc2b6a31a80e651d66340de2237597f3b148fe/media/hip01.jpg"
-    /> <a
-     href="https://dogeos.humaninstrumentalityproject.org"> <img
-       src="https://dogeos.data.humaninstrumentalityproject.org/dogeos-landscape.png"
-    /> </a>
+<pre><code>&lt;img
+   src=&quot;https://raw.githubusercontent.com/themartiancompany/dogeos-coding-style/cfbc2b6a31a80e651d66340de2237597f3b148fe/media/hip01.jpg&quot;
+   href=&quot;https://github.com/themartiancompany&quot;&gt;
+/&gt;
+&lt;img
+   src=&quot;https://dogeos.data.humaninstrumentalityproject.org/dogeos-landscape.png&quot;
+   href=&quot;https://dogeos.humaninstrumentalityproject.org&quot;&gt;
+/&gt;</code></pre>
 </div>
 <div class="horizontal-container" data-align="center">
-<a
-     href="https://ur.humaninstrumentalityproject.org"> <img
-       src="https://ur.data.humaninstrumentalityproject.org/ur.png"
-    /> </a> <a
-     href="https://evmfs.humaninstrumentalityproject.org"> <img
-       src="https://evmfs.data.humaninstrumentalityproject.org/evmfs.png"
-    /> </a>
+<pre><code>&lt;img
+   src=&quot;https://ur.data.humaninstrumentalityproject.org/ur.png&quot;
+   href=&quot;https://ur.humaninstrumentalityproject.org&quot;&gt;
+/&gt;
+&lt;img
+   src=&quot;https://evmfs.data.humaninstrumentalityproject.org/evmfs.png&quot;
+   href=&quot;https://evmfs.humaninstrumentalityproject.org&quot;&gt;
+/&gt;</code></pre>
 </div>
 <div class="horizontal-container" data-align="bottom">
-<a
-     href="https://github.com/themartiancompany/gur"> <img
-       src="https://gur.data.humaninstrumentalityproject.org/gurbuild.png"
-    /> </a> <a
-     href="https://libevm.humaninstrumentalityproject.org"> <img
-       src="https://libevm.data.humaninstrumentalityproject.org/libevm.png"
-    /> </a>
+<pre><code>&lt;img
+   src=&quot;https://gur.data.humaninstrumentalityproject.org/gurbuild.png&quot;
+   href=&quot;https://github.com/themartiancompany/gur&quot;&gt;
+/&gt;
+&lt;img
+   src=&quot;https://libevm.data.humaninstrumentalityproject.org/libevm.png&quot;
+   href=&quot;https://libevm.humaninstrumentalityproject.org&quot;&gt;
+/&gt;</code></pre>
 </div>
 </div>
 <h1 id="human-instrumentality-project-hip">Human Instrumentality Project
@@ -403,9 +411,9 @@ platform pre-installed on DogeOS and distributed through the Ur.</p>
 <p>Yes we know this may be weird to read but what do you want to do
 about it?</p>
 <p>If you have doubts install the application with</p>
-<div class="sourceCode" id="cb1"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">ur</span> <span class="dt">\</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  twitter</span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">ur</span> <span class="dt">\</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  twitter</span></code></pre></div>
 <p>or go ask Elon Musk, but it’s not he will tell you all the truth
 anyway.</p>
 <p>And by the way he can always lie, he’s an human after all and he has
