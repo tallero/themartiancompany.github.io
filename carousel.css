@@ -2,9 +2,14 @@
   .horizontal-container {
     display: flex;
     flex-direction: row;
+    align-items: stretch;
     width: 100%;
     max-width: 80%;
     margin: 0 auto;
     gap: 0rem;
+  }
+
+  .horizontal-container > * {
+    flex: 1;
   }
 </style>
