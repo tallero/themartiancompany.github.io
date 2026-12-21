@@ -29,43 +29,11 @@ The Martian Company is the group behind the
 [Human Instrumentality Project](
   http://www.humaninstrumentalityproject.org).
 
-<div
-  class="vertical-container"
->
-  <div
-     align="top"
-     class="horizontal-container"
-  >
-  <img
-     src="https://raw.githubusercontent.com/themartiancompany/dogeos-coding-style/cfbc2b6a31a80e651d66340de2237597f3b148fe/media/hip01.jpg"
-     href="https://github.com/themartiancompany">
-  <img
-     src="https://dogeos.data.humaninstrumentalityproject.org/dogeos-landscape.png"
-     href="https://dogeos.humaninstrumentalityproject.org">
-  </div>
-  <div
-     align="center"
-     class="horizontal-container"
-  >
-  <img
-     src="https://ur.data.humaninstrumentalityproject.org/ur.png"
-     href="https://ur.humaninstrumentalityproject.org">
-  <img
-     src="https://evmfs.data.humaninstrumentalityproject.org/evmfs.png"
-     href="https://evmfs.humaninstrumentalityproject.org">
-  </div>
-  <div
-     align="bottom"
-     class="horizontal-container"
-  >
-  <img
-     src="https://gur.data.humaninstrumentalityproject.org/gurbuild.png"
-     href="https://github.com/themartiancompany/gur">
-  <img
-     src="https://libevm.data.humaninstrumentalityproject.org/libevm.png"
-     href="https://libevm.humaninstrumentalityproject.org">
-  </div>
-</div>
+<img
+   src="https://raw.githubusercontent.com/themartiancompany/.github/28cafd1165117814b8f28e33be634399e3d3d983/profile/data/hipps.svg"
+   width="500"
+/>
+
 
 # Human Instrumentality Project (`hip`)
 
