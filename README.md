@@ -30,6 +30,9 @@ The Martian Company is the group behind the
 [Human Instrumentality Project](
   http://www.humaninstrumentalityproject.org).
 
+<div
+  style="picture-box"
+>
 <object
    style="picture"
    type="image/svg+xml"
@@ -40,6 +43,7 @@ The Martian Company is the group behind the
     width="500"
   />
 </object>
+</div>
 
 All of the group's work is
 [undeletable](

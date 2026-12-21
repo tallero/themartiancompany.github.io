@@ -1,8 +1,17 @@
 <style>
+  .picture-box {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 100%;
+    max-width: 80%;
+    min-height: 100vh;
+  }
   .picture {
     flex-direction: row;
     display: flex;
-    width: 500px;
+    width: 100%;
     max-width: 80%;
   }
 </style>
