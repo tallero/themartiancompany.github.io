@@ -41,10 +41,9 @@ All of the group's work is
   https://evmfs.docs.humaninstrumentalityproject.org).
 
 An HTTP mirror of the group's software work is available on
-Github on
 [`themartiancompany`](
   https://github.com/themartiancompany)
-namespace.
+Github namespace.
 
 A mirror of this web page is available on their
 Github Pages on
