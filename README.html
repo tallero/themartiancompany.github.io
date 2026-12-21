@@ -256,10 +256,19 @@
     content="OYdBrvK4Z2Z5QgkpSpyXhGjFqvcSU6zv0D8x4RfYX9k"
   />
   <style>
+    .picture-box {
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      display: flex;
+      width: 100%;
+      max-width: 80%;
+      min-height: 100vh;
+    }
     .picture {
       flex-direction: row;
       display: flex;
-      width: 500px;
+      width: 100%;
       max-width: 80%;
     }
   </style>
@@ -269,8 +278,9 @@
 <p>The Martian Company is the group behind the <a
 href="http://www.humaninstrumentalityproject.org">Human Instrumentality
 Project</a>.</p>
+<div class="picture-box">
 <object
-   style="picture"
+   class="picture"
    type="image/svg+xml"
    data="https://hip.data.humaninstrumentalityproject.org/hipps.svg"
 />
@@ -278,6 +288,7 @@ Project</a>.</p>
     src="https://hip.data.humaninstrumentalityproject.org/hipps.jpg"
     width="500"
   /> </object></p>
+</div>
 <p>All of the group’s work is <a
 href="https://evmfs.docs.humaninstrumentalityproject.org">undeletable</a>.</p>
 <p>An HTTP mirror of the group’s software work is available on <a
