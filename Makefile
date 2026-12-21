@@ -99,6 +99,7 @@ build-html:
 	  "COPYING" \
 	  $(MD_FILES) \
 	  $(RST_FILES) \
+	  *".css" \
 	  *".html" \
 	  *".tags" \
 	  "$(BUILD_DIR)"; \
@@ -127,6 +128,7 @@ build-html:
 	  -vf \
 	  "$(BUILD_DIR)/favicon.html" \
 	  "$(BUILD_DIR)/google-site-verification.html" \
+	  "$(BUILD_DIR)/"*".css" \
 	  "$(BUILD_DIR)/"*".tags.html" \
 	  "$(BUILD_DIR)/"*".tags" \
 	  "$(BUILD_DIR)/dark-mode.html" \
@@ -190,6 +192,8 @@ build-html-md-pandoc:
 	      "favicon.html" \
 	    -H \
 	      "google-site-verification.html" \
+	    -H \
+	      "carousel.html" \
 	    -V \
 	      title:"" \
 	    -o \

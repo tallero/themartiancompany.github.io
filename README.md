@@ -29,11 +29,11 @@ The Martian Company is the group behind the
 [Human Instrumentality Project](
   http://www.humaninstrumentalityproject.org).
 
-<div
-   align="center"
-   width="500" >
+<div >
   <div
-     align="top">
+     align="top"
+     class="horizontal-container"
+  >
   <a
      href="https://github.com/themartiancompany">
     <img
@@ -50,7 +50,8 @@ The Martian Company is the group behind the
   </div>
   <div
      align="center"
-     height="357">
+     class="horizontal-container"
+  >
   <a
      href="https://ur.humaninstrumentalityproject.org">
     <img
@@ -68,7 +69,9 @@ The Martian Company is the group behind the
   </div>
   <div
      align="bottom"
-     height="400">
+     height="400"
+     class="horizontal-container"
+  >
   <a
      href="https://github.com/themartiancompany/gur">
     <img

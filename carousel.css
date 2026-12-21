@@ -1,0 +1,10 @@
+<style>
+  .horizontal-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 80%;
+    margin: 0 auto;
+    gap: 0rem;
+  }
+</style>
