@@ -31,10 +31,10 @@ The Martian Company is the group behind the
   http://www.humaninstrumentalityproject.org).
 
 <div
-  style="picture-box"
+  class="picture-box"
 >
 <object
-   style="picture"
+   class="picture"
    type="image/svg+xml"
    data="https://hip.data.humaninstrumentalityproject.org/hipps.svg"
 />
