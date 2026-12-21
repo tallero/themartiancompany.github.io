@@ -34,51 +34,40 @@ The Martian Company is the group behind the
      align="top"
      class="horizontal-container"
   >
-  <a
-     href="https://github.com/themartiancompany">
     <img
        src="https://raw.githubusercontent.com/themartiancompany/dogeos-coding-style/cfbc2b6a31a80e651d66340de2237597f3b148fe/media/hip01.jpg"
+       href="https://github.com/themartiancompany">
     />
-  <a
-     href="https://dogeos.humaninstrumentalityproject.org">
     <img
        src="https://dogeos.data.humaninstrumentalityproject.org/dogeos-landscape.png"
+       href="https://dogeos.humaninstrumentalityproject.org">
     />
-  </a>
   </div>
   <div
      align="center"
      class="horizontal-container"
   >
-  <a
-     href="https://ur.humaninstrumentalityproject.org">
     <img
        src="https://ur.data.humaninstrumentalityproject.org/ur.png"
+       href="https://ur.humaninstrumentalityproject.org">
     />
-  </a>
-  <a
-     href="https://evmfs.humaninstrumentalityproject.org">
     <img
        src="https://evmfs.data.humaninstrumentalityproject.org/evmfs.png"
+       href="https://evmfs.humaninstrumentalityproject.org">
     />
-  </a>
   </div>
   <div
      align="bottom"
      class="horizontal-container"
   >
-  <a
-     href="https://github.com/themartiancompany/gur">
     <img
        src="https://gur.data.humaninstrumentalityproject.org/gurbuild.png"
+       href="https://github.com/themartiancompany/gur">
     />
-  </a>
-  <a
-     href="https://libevm.humaninstrumentalityproject.org">
     <img
        src="https://libevm.data.humaninstrumentalityproject.org/libevm.png"
+       href="https://libevm.humaninstrumentalityproject.org">
     />
-  </a>
   </div>
 </div>
 
