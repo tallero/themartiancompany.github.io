@@ -29,7 +29,9 @@ The Martian Company is the group behind the
 [Human Instrumentality Project](
   http://www.humaninstrumentalityproject.org).
 
-<div >
+<div
+  class="vertical-container"
+>
   <div
      align="top"
      class="horizontal-container"
