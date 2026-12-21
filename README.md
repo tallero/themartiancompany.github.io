@@ -30,11 +30,14 @@ The Martian Company is the group behind the
 [Human Instrumentality Project](
   http://www.humaninstrumentalityproject.org).
 
-<img
-   href="https://humaninstrumentalityproject.org/HIP.html"
-   src="https://hip.data.humaninstrumentalityproject.org/hipps.svg"
-   width="500"
+<object
+   type="image/svg+xml"
+   data="https://hip.data.humaninstrumentalityproject.org/hipps.svg"
 />
+  <img
+    src="https://hip.data.humaninstrumentalityproject.org/hipps.jpg"
+  />
+</object>
 
 All of the group's work is
 [undeletable](
