@@ -321,6 +321,20 @@
     content="OYdBrvK4Z2Z5QgkpSpyXhGjFqvcSU6zv0D8x4RfYX9k"
   />
   <style>
+    .vertical-container {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      width: 100%;
+      max-width: 80%;
+      margin: 0 auto;
+      gap: 0rem;
+    }
+
+    .vertical-container > * {
+      flex: 1;
+    }
+
     .horizontal-container {
       display: flex;
       flex-direction: row;
@@ -340,7 +354,7 @@
 <p>The Martian Company is the group behind the <a
 href="http://www.humaninstrumentalityproject.org">Human Instrumentality
 Project</a>.</p>
-<div>
+<div class="vertical-container">
 <div class="horizontal-container" data-align="top">
 <img
      src="https://raw.githubusercontent.com/themartiancompany/dogeos-coding-style/cfbc2b6a31a80e651d66340de2237597f3b148fe/media/hip01.jpg"
