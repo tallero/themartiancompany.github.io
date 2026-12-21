@@ -193,7 +193,7 @@ build-html-md-pandoc:
 	    -H \
 	      "google-site-verification.html" \
 	    -H \
-	      "carousel.html" \
+	      "carousel.css" \
 	    -V \
 	      title:"" \
 	    -o \
