@@ -24,84 +24,36 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
+# The Martian Company
 
 The Martian Company is the group behind the
 [Human Instrumentality Project](
   http://www.humaninstrumentalityproject.org).
 
 <img
-   src="https://raw.githubusercontent.com/themartiancompany/.github/28cafd1165117814b8f28e33be634399e3d3d983/profile/data/hipps.svg"
+   href="https://humaninstrumentalityproject.org/HIP.html"
+   src="https://hip.data.humaninstrumentalityproject.org/hipps.svg"
    width="500"
 />
 
+All of the group's work is
+[undeletable](
+  https://evmfs.docs.humaninstrumentalityproject.org).
 
-# Human Instrumentality Project (`hip`)
+An HTTP mirror of the group's software work is available on
+Github on
+[`themartiancompany`](
+  https://github.com/themartiancompany)
+namespace.
 
-The Human Instrumentality Project provides
-hardware and software for the betterment of
-humanity.
+A mirror of this web page is available on their
+Github Pages on
+[`themartiancompany.github.io`](
+  https://themartiancompany.github.io).
 
-## Hardware
+## License
 
-### HIP-01
-
-The HIP-01 is an experimental mobile device
-sold by The Martian Company for the HIP.
-
-[Read the press conference on X](
-  https://x.com/truocolo/status/1800569607821959387)
-
-[Buy one](
-  https://www.paypal.com/ncp/payment/49L4HCVHW26V2)
-(all out for now!)
-
-## Software
-
-### Life
-
-A uncensorable, undeletable, collection of software for
-which there is still no formal definition in literature.
-
-Some define it an app layer.
-
-Runs on mobile devices, on desktop and portable computers.
-
-### [DogeOS](https://dogeos.humaninstrumentalityproject.org)
-
-Extension (so actually a subset) of Life with a specific focus
-on attempting to tackle certain concrete real world plaguing issues.
-
-### [Ur](https://ur.humaninstrumentalityproject.org)
-
-Uncensorable, undeletable, decentralized, distributed,
-unstoppable user repository and application store software
-running on blockchain networks, integral part of Life and DogeOS.
-
-### [Ethereum Virtual Machine File System](https://evmfs.humaninstrumentalityproject.org)
-
-Distributed uncensorable file system used by the Ur running on
-Ethereum Virtual Machine-compatible blockchain networks.
-
-### [Twitter](https://github.com/themartiancompany/twitter)
-
-Uncensorable, undeletable, unstoppable, distributed,
-publishing platform pre-installed on DogeOS and
-distributed through the Ur.
-
-Yes we know this may be weird to read but what do you want to do about it?
-
-If you have doubts install the application with
-
-```bash
-ur \
-  twitter
-```
-
-or go ask Elon Musk,
-but it's not he will tell you all the truth anyway.
-
-And by the way he can always lie, he's an human after all and
-he has no obligations to tell the truth to anybody.
-
-Also eventually it's not like he can do anything about it except
-bringing down this HTTPS page (but not the EVMFS one) or kill us.
+This resource is released by Pellegrino Prevete
+under the terms of the
+[GNU Affero General Public License version 3](
+  COPYING).
