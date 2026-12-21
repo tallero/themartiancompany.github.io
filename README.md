@@ -31,7 +31,7 @@ The Martian Company is the group behind the
   http://www.humaninstrumentalityproject.org).
 
 <div
-  class="picture-box"
+  align="center"
 >
 <object
    class="picture"
